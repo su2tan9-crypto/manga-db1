@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library</title>
+</head>
+<body>
+    <h1>Манга-го Айса</h1>
+    <hr>
+
+    <style>
+        body{
+            background-color: black;
+            color: brown;
+        }
+        a{
+            color: brown;
+        }
+    </style>
+
+    {% for manga in mangas %}
+    <img src="/static/images/{{ manga.image }}" width="150">
+    <p>
+        <a href="/manga/{{ manga.id }}">{{ manga.name }}</a>
+    </p>
+    {% endfor %}
+    
+</body>
+</html>

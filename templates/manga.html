@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library</title>
+</head>
+<body>
+    <h1>{{ manga.name }}</h1>
+
+    <style>
+        body{
+            background-color: black;
+            color: brown;
+        }
+        a{
+            color: brown;
+        }
+    </style>
+
+    <img src="/static/images/{{ manga.image }}" width="130">
+    <h2>Жанр: {{ manga.genre }}</h2>
+
+    <p>
+        <a href="/">Назад</a>
+    </p>
+    
+</body>
+</html>
